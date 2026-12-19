@@ -132,6 +132,7 @@ The project is still in progress. Planned follow-up tasks include:
 - `Documentation/` — Network design, implementation notes and test records.
 - `Configurations/` — Device configuration exports (to be added after review).
 - `Screenshots/` — Implementation and verification evidence (to be added).
+- `Interview-Preparation/` — Technical question bank, project-based interview walkthrough, troubleshooting scenarios and competency answer frameworks.
 
 ## Project Status
 
