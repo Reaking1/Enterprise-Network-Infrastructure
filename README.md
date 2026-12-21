@@ -117,7 +117,8 @@ The recorded successful tests returned four replies with 0% packet loss. These r
 
 The project is still in progress. Planned follow-up tasks include:
 
-- Confirm and document saved startup configurations on R1, SW1 and SW2.
+- Complete external TFTP backups for R1, SW1 and SW2. R1's backup to SERVER01 succeeded; SW1's backup is pending because its management SVI/default-gateway configuration has not yet been completed and verified.
+- Configure and verify management SVIs and default gateways on SW1 and SW2 before attempting their remote TFTP backups.
 - Capture screenshots of the topology, VLAN tables, trunk status, router interfaces and representative ping tests.
 - Export reviewed and sanitised device configurations into the Configurations directory.
 - Review management-plane security and remote administration configuration.
